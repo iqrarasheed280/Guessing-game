@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+
+
+    <h1>My Guessing Game</h1>
+    <button onclick="reset_game()">Reset Game</button>
+    <div class="img-container center">
+        <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMzN5dm94eHo3cWd3eHI1enVxbG9jOXhuNTdnOWExeGIzcWsxZWRkcSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/2D8g2rXcWx1DO/giphy.gif">
+
+    </div>
+    <div class="msg-container center">
+        <h3>Wellcome to wonderful guessing game. Im thinking of a number, can guess it ?</h3>
+    </div>
+<div class="center">
+    <input id="number" type="number" placeholder="??"/>
+    <button onclick="play_game() " id="Submit">Guess!</button>
+</div>
+<div>
+
+    <div class="center">
+      <h4 id="message">LETS PLAY</h4>  
+    </div>
+
+    <div class="center">
+        <h3 id="hint"></h3>
+    </div>
+
+<div class="center">
+    <img id="gif" src="">
+</div>
+<div class="center">
+    <p id="guesses" style="margin: 20;"></p>
+</div>
+
+</div>
+</body>
+<script src="index.js"></script>
+</html>
